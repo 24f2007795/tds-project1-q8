@@ -1,0 +1,6 @@
+{
+"prompt": "A surreal yet physically plausible architectural scene showing multiple small staircases arranged in sections. In each individual staircase, people are clearly walking upward step by step. However, when viewed as a whole, the entire structure subtly slopes downward, forming a larger descending path. The composition creates a visual contradiction where all local movements are upward, but the global direction is downward. The environment is realistic with natural lighting and human figures, no text, no symbols, no diagrams. The scene should feel uncanny and slightly disorienting, as if something is logically wrong but visually consistent.",
+"model": "DALL·E 3",
+"paradox": "Simpson's Paradox",
+"visual_logic": "Each staircase shows upward movement locally, but the full structure slopes downward globally, reversing the apparent trend."
+}
